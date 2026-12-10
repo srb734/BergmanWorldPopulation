@@ -1,0 +1,31 @@
+Package: BergmanWorldPopulation
+Type: Package
+Title: Sammi's Final Package for Stats 445
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Sammi", "Bergman",
+      email = "srb734@nau.edu",
+      role = c("aut", "cre")
+    )
+  )
+Description: This package was designed so Sammi Bergman can pass her class. We shall explore World Population data to demonstrate that I can set up a package. With that, we will look at 70 years of country population data and make something cool. 
+License: SammInc
+Encoding: UTF-8
+LazyData: true
+Config/roxygen2/version: 8.0.0
+Depends: 
+    R (>= 3.5),
+    tidyverse
+Imports: 
+    devtools,
+    dplyr,
+    ggplot2,
+    magrittr,
+    readxl,
+    roxygen2,
+    rvest,
+    usethis
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3

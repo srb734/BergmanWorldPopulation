@@ -1,0 +1,28 @@
+## Question 4 [30 points]
+
+*This problem should be listed on the submitted PDF and provide a link to your GitHub package.*
+
+We now have some really interesting World Cup and World Population data as well as a function that allows us to view any population graphs of UN countries. Let's package this up with some additional troubleshooting. Follow the steps below and ensure you upload the package to GitHub.
+
+**a.** Initialize a new package named `YourLastNameWorldPopulation`.
+
+done
+
+
+**b.** Add the `World_Population.xlsx` file to the `data-raw` folder.
+
+done
+
+**c.** Using your cleaning script from **Question 2b**, add the cleaned version of the world population data to the package.  Call this data set `WorldPopulation`, ensure it gives only the columns as given in **Question 2b**. Make sure to document the data set.
+
+done
+
+**d.** Using similar steps for `World_Population` add the `World_Cup` data, with documentation, to your package.
+done
+**e.** Add to your package the function `CountryPopulation`.  Be sure to include a description for the documentation.
+done
+**f.** Add a unit test to the package to check if a country name entered is in the cleaned data file `WorldPopulation`.  If the country is not present, then the function `CountryPopulation` should return an error.
+
+**g.** Compile your package and upload to GitHub within the repository `YourLastNameWorldPopulation`.
+
+**h.** As a solution to Question 4, provide the link to your GitHub package. The package should be able to install directly from GitHub to receive credit for this question.
